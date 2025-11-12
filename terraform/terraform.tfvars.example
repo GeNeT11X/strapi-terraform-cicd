@@ -1,0 +1,10 @@
+# Copy this file to terraform.tfvars and update with your values
+
+# AWS Key Pair name (must exist in ap-south-1 region)
+key_name = "your-key-pair-name"
+
+# AWS Region (optional, defaults to ap-south-1)
+aws_region = "ap-south-1"
+
+# EC2 Instance Type (optional, defaults to t2.micro)
+instance_type = "t2.micro"
